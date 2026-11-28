@@ -4,13 +4,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0c100e">
-    <title>JanekTech | Windows apps and developer tools</title>
-    <meta name="description" content="Browse JanekTech editors, Windows utilities, server tools, and documentation.">
+    <title>JanekTech | Apps, developer tools and Cloud</title>
+    <meta name="description" content="Discover JanekTech Cloud: share files, publish websites and create short links with one account. Explore Windows apps and developer tools.">
     <link rel="canonical" href="https://janektech.pl/">
     <link rel="icon" href="favicon.ico">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="JanekTech">
-    <meta property="og:title" content="JanekTech | Windows apps and developer tools">
+    <meta property="og:title" content="JanekTech | Apps, developer tools and Cloud">
     <meta property="og:url" content="https://janektech.pl/">
     <meta property="og:image" content="https://janektech.pl/images/og-image.png">
     <link rel="stylesheet" href="style.css">
@@ -22,28 +22,51 @@
         <div class="jt-container jt-header-wrap">
             <a class="jt-brand" href="index.html"><img src="images/logo.png" alt="" width="31" height="31"><span>JanekTech</span></a>
             
-            <nav class="jt-nav" id="nav-links" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="apps/appmenu.html">Apps</a><a href="docs/docs.html">Docs</a><a href="http://janektechphp.playit.plus/janektech/community.php">Community</a></nav>
+            <nav class="jt-nav" id="nav-links" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="apps/appmenu.html">Apps</a><a class="cloud-nav-link" href="https://cloud.janektech.pl/">Cloud</a><a href="docs/docs.html">Docs</a><a href="http://janektechphp.playit.plus/janektech/community.php">Community</a></nav>
         </div>
     </header>
     <main class="jt-container" id="main">
-        <section class="home-hero" aria-labelledby="home-title">
+        <section class="home-hero cloud-home-hero" aria-labelledby="home-title">
             <div class="home-lead">
-                <p class="code-label welcome-label">Build <span aria-hidden="true">•</span> Create <span aria-hidden="true">•</span> Share</p>
-                <h1 id="home-title">Welcome to<br><em>JanekTech</em></h1>
-                <p class="home-intro">Your next idea starts here.</p>
-                <p class="home-description">Discover Windows apps and developer tools, create your own website, or upload files. Explore what you can build with JanekTech.</p>
+                <p class="code-label welcome-label">JANEKTECH CLOUD</p>
+                <h1 id="home-title">Create here.<br><em>Share everywhere.</em></h1>
+                <p class="home-intro">Your workspace, in the Cloud.</p>
+                <p class="home-description">Share files, publish static websites and create short links. JanekTech Cloud brings Files, Sites and Links together with one account.</p>
                 <div class="home-actions">
-                    <a class="primary-btn" href="apps/appmenu.html">Explore apps</a>
-                    <a class="secondary-btn" href="https://sites.janektech.pl/">Create a site</a>
-                    <a class="secondary-btn" href="https://files.janektech.pl/">Upload Files</a>
+                    <a class="primary-btn" href="https://cloud.janektech.pl/">Open JanekTech Cloud</a>
+                    <a class="secondary-btn" href="apps/appmenu.html">Explore apps</a>
                 </div>
+                <p class="cloud-signin">Already have a JanekTech account? <a href="https://cloud.janektech.pl/files/?page=login">Sign in to Cloud</a></p>
+            </div>
+            <div class="cloud-product-preview" aria-label="JanekTech Cloud service preview">
+                <div class="cloud-preview-chrome"><span class="cloud-preview-brand"><img src="images/cloud-ja.png" alt="" width="72" height="36"><strong>JanekTech Cloud</strong></span><span class="cloud-preview-label">platform preview</span></div>
+                <div class="cloud-preview-body">
+                    <p class="cloud-preview-path">~/cloud / overview</p><h2>One workspace.<br>Ready for your next idea.</h2>
+                    <div class="cloud-preview-services">
+                        <a href="https://cloud.janektech.pl/files/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z M3 9h18"/></svg><strong>Files</strong><span>Store &amp; share</span></a>
+                        <a href="https://cloud.janektech.pl/sites/?page=dashboard"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><strong>Sites</strong><span>Build &amp; publish</span></a>
+                        <a href="https://cloud.janektech.pl/links/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-7 6-2 2a4 4 0 0 1-5-6l4-4a4 4 0 0 1 6 0m2 2 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0"/></svg><strong>Links</strong><span>Shorten &amp; redirect</span></a>
+                    </div>
+                    <div class="cloud-preview-capacity"><span><strong>1 GB</strong> file storage</span><span><strong>5</strong> sites</span><span><strong>1</strong> account</span></div>
+                    <div class="cloud-preview-command"><span aria-hidden="true">&gt;</span><code>store · publish · share</code><span class="cloud-command-cursor" aria-hidden="true">_</span></div>
+                </div>
+                <a class="cloud-preview-address" href="https://cloud.janektech.pl/">cloud.janektech.pl</a>
+            </div>
+        </section>
+
+        <section class="cloud-promo-section" aria-labelledby="cloud-promo-title">
+            <div class="cloud-promo-heading"><div><p class="code-label">Connected by Cloud</p><h2 id="cloud-promo-title">Three services. One account.</h2></div><a class="inline-link" href="https://cloud.janektech.pl/files/?page=register">Create your Cloud account</a></div>
+            <div class="cloud-promo-grid">
+                <article><p class="cloud-service-code">cloud.files</p><h3>Send files with a link.</h3><p>Upload, manage and share your files. Recipients can download without creating an account.</p><a href="https://cloud.janektech.pl/files/">Open Files</a></article>
+                <article><p class="cloud-service-code">cloud.sites</p><h3>Put your website online.</h3><p>Publish static sites from a ZIP or Website Builder 6. Manage up to five sites in your workspace.</p><a href="https://cloud.janektech.pl/sites/?page=dashboard">Open Sites</a></article>
+                <article><p class="cloud-service-code">cloud.links</p><h3>Make your links shorter.</h3><p>Create a custom short URL, update its destination and view request counts from your dashboard.</p><a href="https://cloud.janektech.pl/links/">Open Links</a></article>
             </div>
         </section>
 
         <section class="home-section" id="featured" aria-labelledby="featured-title">
             <div class="home-heading">
                 <h2 id="featured-title">Featured projects</h2>
-                <a class="inline-link" href="apps/appmenu.html">View all apps <span aria-hidden="true">↗</span></a>
+                <a class="inline-link" href="apps/appmenu.html">View all apps </a>
             </div>
             <div class="release-grid">
                 <article class="release-card snake-feature" id="snakeide">
@@ -51,8 +74,8 @@
                         <p class="code-label">Python editor</p>
                         <h3>SnakeIde <span class="release-version">1.0</span></h3>
                         <p>Write, run and debug Python on Windows. Pick a project interpreter, browse installed libraries and package your script into an executable.</p>
-                        <a class="inline-link" href="apps/snakeide/app.html">Explore SnakeIde <span aria-hidden="true">→</span></a>
-                        <a class="inline-link secondary-link" href="https://download.janektech.pl/download.php?app=snakeide">Download SnakeIde <span aria-hidden="true">↗</span></a>
+                        <a class="inline-link" href="apps/snakeide/app.html">Explore SnakeIde </a>
+                        <a class="inline-link secondary-link" href="https://download.janektech.pl/download.php?app=snakeide">Download SnakeIde </a>
                     </div>
                     <img class="release-art" src="images/apps/snakeide.png" alt="" width="102" height="102">
                 </article>
@@ -60,8 +83,8 @@
                     <div class="release-copy">
                         <p class="code-label">Web development</p>
                         <h3>Website Builder <span class="release-version">6</span></h3>
-                        <p>Code and preview your website, check responsive sizes and test PHP projects locally.</p>
-                        <a class="inline-link" href="apps/wb/app.html">Explore Website Builder <span aria-hidden="true">→</span></a>
+                        <p>Code and preview your website, check responsive sizes and test PHP projects locally. Publish to JanekTech Cloud with the Sites add-on.</p>
+                        <a class="inline-link" href="apps/wb/app.html">Explore Website Builder </a>
                         <a class="inline-link secondary-link" id="wb6-trailer" href="apps/wb/app.html#trailer">Watch the trailer</a>
                     </div>
                     <img class="release-art wb-art" src="apps/wb/media/wb6-icon.png" alt="" width="72" height="72">
@@ -74,7 +97,7 @@
             <div class="resource-grid">
                 <a href="docs/docs.html"><span class="resource-symbol" aria-hidden="true">{ }</span><strong>Documentation</strong><span class="resource-copy">Read the Website Builder addon guide.</span><span class="resource-arrow" aria-hidden="true">↗</span></a>
                 <a href="http://janektechphp.playit.plus/janektech/community.php"><span class="resource-symbol" aria-hidden="true">//</span><strong>Community</strong><span class="resource-copy">Find addons and share your work.</span><span class="resource-arrow" aria-hidden="true">↗</span></a>
-                <a href="https://sites.janektech.pl/"><span class="resource-symbol" aria-hidden="true">./</span><strong>Create a site</strong><span class="resource-copy">Start a JanekTech-hosted website.</span><span class="resource-arrow" aria-hidden="true">↗</span></a>
+                <a href="https://cloud.janektech.pl/sites/?page=dashboard"><span class="resource-symbol" aria-hidden="true">./</span><strong>Create a site</strong><span class="resource-copy">Start a JanekTech-hosted website.</span><span class="resource-arrow" aria-hidden="true">↗</span></a>
             </div>
         </section>
 
@@ -84,9 +107,9 @@
                 <h2 id="network-title">JanekNetwork</h2>
                 <p>Play with friends or share your Minecraft server without router port forwarding.</p>
                 <div class="network-links">
-                    <a class="inline-link" href="https://www.mediafire.com/file/3u5zgt38cj2emam/JanekNetworkAgent.exe/file">Download relay app <span aria-hidden="true">↗</span></a>
-                    <a class="inline-link" href="apps/mcc/app.html">Host with MCC <span aria-hidden="true">→</span></a>
-                    <a class="inline-link" href="docs/docs.html#network-setup">Setup guide <span aria-hidden="true">→</span></a>
+                    <a class="inline-link" href="https://www.mediafire.com/file/3u5zgt38cj2emam/JanekNetworkAgent.exe/file">Download relay app </a>
+                    <a class="inline-link" href="apps/mcc/app.html">Host with MCC </a>
+                    <a class="inline-link" href="docs/docs.html#network-setup">Setup guide </a>
                 </div>
             </div>
             <div class="network-console">
@@ -105,8 +128,7 @@
             <p class="code-label">Official JanekTech addresses</p>
             <nav class="jt-domains" aria-label="Official websites">
                 <a href="https://janektech.pl/">janektech.pl</a>
-                <a href="https://sites.janektech.pl/">sites.janektech.pl</a>
-                <a href="https://files.janektech.pl/">files.janektech.pl</a>
+                <a href="https://cloud.janektech.pl/">cloud.janektech.pl</a>
             </nav>
             <p class="jt-mail">Official no-reply email: <span>noreplyjanektech@gmail.com</span></p>
         </div>
