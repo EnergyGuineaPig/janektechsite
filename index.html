@@ -1,239 +1,41 @@
 <!doctype html>
-<html lang="en">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#0c100e">
-    <title>JanekTech | Apps, developer tools and Cloud</title>
-    <meta name="description" content="Discover JanekTech Cloud: share files, publish websites and create short links with one account. Explore Windows apps and developer tools.">
-    <link rel="canonical" href="https://janektech.pl/">
-    <link rel="icon" href="favicon.ico">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="JanekTech">
-    <meta property="og:title" content="JanekTech | Apps, developer tools and Cloud">
-    <meta property="og:url" content="https://janektech.pl/">
-    <meta property="og:image" content="https://janektech.pl/images/og-image.png">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body class="jt-site jt-home">
-    <canvas id="matrix-background" aria-hidden="true"></canvas>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="jt-header">
-        <div class="jt-container jt-header-wrap">
-            <a class="jt-brand" href="index.html"><img src="images/logo.png" alt="" width="31" height="31"><span>JanekTech</span></a>
-            
-            <nav class="jt-nav" id="nav-links" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="apps/appmenu.html">Apps</a><a class="cloud-nav-link" href="https://cloud.janektech.pl/">Cloud</a><a href="docs/docs.html">Docs</a><a href="http://janektechphp.playit.plus/janektech/community.php">Community</a></nav>
-        </div>
-    </header>
-    <main class="jt-container" id="main">
-        <section class="home-hero cloud-home-hero" aria-labelledby="home-title">
-            <div class="home-lead">
-                <p class="code-label welcome-label">JANEKTECH CLOUD</p>
-                <h1 id="home-title">Create here.<br><em>Share everywhere.</em></h1>
-                <p class="home-intro">Your workspace, in the Cloud.</p>
-                <p class="home-description">Share files, publish static websites and create short links. JanekTech Cloud brings Files, Sites and Links together with one account.</p>
-                <div class="home-actions">
-                    <a class="primary-btn" href="https://cloud.janektech.pl/">Open JanekTech Cloud</a>
-                    <a class="secondary-btn" href="apps/appmenu.html">Explore apps</a>
-                </div>
-                <p class="cloud-signin">Already have a JanekTech account? <a href="https://cloud.janektech.pl/files/?page=login">Sign in to Cloud</a></p>
-            </div>
-            <div class="cloud-product-preview" aria-label="JanekTech Cloud service preview">
-                <div class="cloud-preview-chrome"><span class="cloud-preview-brand"><img src="images/cloud-ja.png" alt="" width="72" height="36"><strong>JanekTech Cloud</strong></span><span class="cloud-preview-label">platform preview</span></div>
-                <div class="cloud-preview-body">
-                    <p class="cloud-preview-path">~/cloud / overview</p><h2>One workspace.<br>Ready for your next idea.</h2>
-                    <div class="cloud-preview-services">
-                        <a href="https://cloud.janektech.pl/files/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z M3 9h18"/></svg><strong>Files</strong><span>Store &amp; share</span></a>
-                        <a href="https://cloud.janektech.pl/sites/?page=dashboard"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><strong>Sites</strong><span>Build &amp; publish</span></a>
-                        <a href="https://cloud.janektech.pl/links/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-7 6-2 2a4 4 0 0 1-5-6l4-4a4 4 0 0 1 6 0m2 2 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0"/></svg><strong>Links</strong><span>Shorten &amp; redirect</span></a>
-                    </div>
-                    <div class="cloud-preview-capacity"><span><strong>1 GB</strong> file storage</span><span><strong>5</strong> sites</span><span><strong>1</strong> account</span></div>
-                    <div class="cloud-preview-command"><span aria-hidden="true">&gt;</span><code>store · publish · share</code><span class="cloud-command-cursor" aria-hidden="true">_</span></div>
-                </div>
-                <a class="cloud-preview-address" href="https://cloud.janektech.pl/">cloud.janektech.pl</a>
-            </div>
-        </section>
-
-        <section class="cloud-promo-section" aria-labelledby="cloud-promo-title">
-            <div class="cloud-promo-heading"><div><p class="code-label">Connected by Cloud</p><h2 id="cloud-promo-title">Three services. One account.</h2></div><a class="inline-link" href="https://cloud.janektech.pl/files/?page=register">Create your Cloud account</a></div>
-            <div class="cloud-promo-grid">
-                <article><p class="cloud-service-code">cloud.files</p><h3>Send files with a link.</h3><p>Upload, manage and share your files. Recipients can download without creating an account.</p><a href="https://cloud.janektech.pl/files/">Open Files</a></article>
-                <article><p class="cloud-service-code">cloud.sites</p><h3>Put your website online.</h3><p>Publish static sites from a ZIP or Website Builder 6. Manage up to five sites in your workspace.</p><a href="https://cloud.janektech.pl/sites/?page=dashboard">Open Sites</a></article>
-                <article><p class="cloud-service-code">cloud.links</p><h3>Make your links shorter.</h3><p>Create a custom short URL, update its destination and view request counts from your dashboard.</p><a href="https://cloud.janektech.pl/links/">Open Links</a></article>
-            </div>
-        </section>
-
-        <section class="home-section" id="featured" aria-labelledby="featured-title">
-            <div class="home-heading">
-                <h2 id="featured-title">Featured projects</h2>
-                <a class="inline-link" href="apps/appmenu.html">View all apps </a>
-            </div>
-            <div class="release-grid">
-                <article class="release-card jome-feature" id="jome">
-                    <div class="release-copy">
-                        <p class="code-label">Windows browser</p>
-                        <h3>Jome <span class="release-version">3.2</span></h3>
-                        <p>A light gray Windows browser with cookies and site data cleared on exit by default, history off, automatic JanekTech DNS fallback and built-in Tor.</p>
-                        <a class="inline-link" href="apps/jome/app.html">Explore Jome 3.2 </a>
-                        <a class="inline-link secondary-link" href="https://download.janektech.pl/download.php?app=jome">Open download page </a>
-                    </div>
-                    <img class="release-art" src="apps/jome/media/jome.png?v=20261216-2" alt="Jome browser logo" width="80" height="80" loading="lazy">
-                </article>
-                <article class="release-card snake-feature" id="snakeide">
-                    <div class="release-copy">
-                        <p class="code-label">Python editor</p>
-                        <h3>SnakeIde <span class="release-version">1.0</span></h3>
-                        <p>Write, run and debug Python on Windows. Pick a project interpreter, browse installed libraries and package your script into an executable.</p>
-                        <a class="inline-link" href="apps/snakeide/app.html">Explore SnakeIde </a>
-                        <a class="inline-link secondary-link" href="https://download.janektech.pl/download.php?app=snakeide">Download SnakeIde </a>
-                    </div>
-                    <img class="release-art" src="images/apps/snakeide.png" alt="" width="102" height="102">
-                </article>
-                <article class="release-card" id="website-builder">
-                    <div class="release-copy">
-                        <p class="code-label">Web development</p>
-                        <h3>Website Builder <span class="release-version">6</span></h3>
-                        <p>Code and preview your website, check responsive sizes and test PHP projects locally. Publish to JanekTech Cloud with the Sites add-on.</p>
-                        <a class="inline-link" href="apps/wb/app.html">Explore Website Builder </a>
-                        <a class="inline-link secondary-link" id="wb6-trailer" href="apps/wb/app.html#trailer">Watch the trailer</a>
-                    </div>
-                    <img class="release-art wb-art" src="apps/wb/media/wb6-icon.png" alt="" width="72" height="72">
-                </article>
-            </div>
-        </section>
-
-        <section class="home-section" aria-labelledby="resources-title">
-            <div class="home-heading"><h2 id="resources-title">Resources</h2></div>
-            <div class="resource-grid">
-                <a href="docs/docs.html"><span class="resource-symbol" aria-hidden="true">{ }</span><strong>Documentation</strong><span class="resource-copy">Read the Website Builder addon guide.</span><span class="resource-arrow" aria-hidden="true">↗</span></a>
-                <a href="http://janektechphp.playit.plus/janektech/community.php"><span class="resource-symbol" aria-hidden="true">//</span><strong>Community</strong><span class="resource-copy">Find addons and share your work.</span><span class="resource-arrow" aria-hidden="true">↗</span></a>
-                <a href="https://cloud.janektech.pl/sites/?page=dashboard"><span class="resource-symbol" aria-hidden="true">./</span><strong>Create a site</strong><span class="resource-copy">Start a JanekTech-hosted website.</span><span class="resource-arrow" aria-hidden="true">↗</span></a>
-            </div>
-        </section>
-
-        <section class="home-section home-network" id="janeknetwork" aria-labelledby="network-title">
-            <div>
-                <p class="code-label">Minecraft Java Edition</p>
-                <h2 id="network-title">JanekNetwork</h2>
-                <p>Play with friends or share your Minecraft server without router port forwarding.</p>
-                <div class="network-links">
-                    <a class="inline-link" href="https://www.mediafire.com/file/3u5zgt38cj2emam/JanekNetworkAgent.exe/file">Download relay app </a>
-                    <a class="inline-link" href="apps/mcc/app.html">Host with MCC </a>
-                    <a class="inline-link" href="docs/docs.html#network-setup">Setup guide </a>
-                </div>
-            </div>
-            <div class="network-console">
-                <span class="code-label">server.address</span>
-                <div class="jn-address-row">
-                    <code id="jn-server-address">janeknetwork.janektech.pl</code>
-                    <button class="secondary-btn jn-copy" type="button" id="jn-copy-address"><span id="jn-copy-label">Copy IP</span></button>
-                </div>
-                <p id="jn-copy-status" role="status">Minecraft → Multiplayer → Add Server. Use the matching version and mods for modded servers.</p>
-            </div>
-        </section>
-    </main>
-    <footer class="jt-footer">
-        <a href="index.html">JanekTech <span>© 2026</span></a>
-        <div class="jt-official">
-            <p class="code-label">Official JanekTech addresses</p>
-            <nav class="jt-domains" aria-label="Official websites">
-                <a href="https://janektech.pl/">janektech.pl</a>
-                <a href="https://cloud.janektech.pl/">cloud.janektech.pl</a>
-            </nav>
-            <p class="jt-mail">Official no-reply email: <span>noreplyjanektech@gmail.com</span></p>
-        </div>
-        <nav class="jt-footer-links" aria-label="Footer links">
-            <a href="docs/docs.html">Documentation</a>
-            <a href="apps/ver/index.html">Version archive</a>
-            <a href="terms.html">Terms</a>
-        </nav>
-        <button class="matrix-toggle" id="matrix-toggle" type="button" hidden>Pause background</button>
-    </footer>
-    <script src="network.js" defer></script>
-
-    <script>
-    (() => {
-        const canvas = document.getElementById('matrix-background');
-        const toggle = document.getElementById('matrix-toggle');
-        const context = canvas.getContext('2d');
-        if (!context) return;
-
-        const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-        let playing = !motion.matches;
-        let width = 0, height = 0, streams = [], frame = 0, previous = 0;
-        const step = 25;
-        const digits = '0123456789';
-
-        function draw(advance) {
-            context.clearRect(0, 0, width, height);
-            context.font = '14px ui-monospace, Consolas, monospace';
-            for (const stream of streams) {
-                for (let row = 0; row < stream.length; row++) {
-                    const y = stream.y - row * step;
-                    if (y < -step || y > height + step) continue;
-                    const alpha = (1 - row / stream.length) * 0.52;
-                    context.fillStyle = row === 0
-                        ? 'rgba(113, 167, 119, 0.75)'
-                        : `rgba(36, 120, 46, ${alpha})`;
-                    context.fillText(stream.digits[row], stream.x, y);
-                }
-                if (advance) {
-                    stream.y += stream.speed;
-                    if (Math.random() > 0.88) {
-                        const index = Math.floor(Math.random() * stream.length);
-                        stream.digits[index] = digits[Math.floor(Math.random() * digits.length)];
-                    }
-                    if (stream.y - stream.length * step > height) stream.y = -step;
-                }
-            }
-        }
-
-        function resize() {
-            width = window.innerWidth;
-            height = window.innerHeight;
-            const ratio = Math.min(window.devicePixelRatio || 1, 1.5);
-            canvas.width = Math.round(width * ratio);
-            canvas.height = Math.round(height * ratio);
-            context.setTransform(ratio, 0, 0, ratio, 0, 0);
-            streams = Array.from({ length: Math.ceil(width / step) }, (_, index) => {
-                const length = 8 + Math.floor(Math.random() * 17);
-                return {
-                    x: index * step + 6,
-                    y: Math.random() * (height + length * step),
-                    speed: 1.4 + Math.random() * 2.8,
-                    length,
-                    digits: Array.from({ length }, () => digits[Math.floor(Math.random() * digits.length)])
-                };
-            });
-            draw(false);
-        }
-
-        function animate(now) {
-            if (!playing || document.hidden) { frame = 0; return; }
-            if (now - previous >= 50) { draw(true); previous = now; }
-            frame = window.requestAnimationFrame(animate);
-        }
-
-        function update() {
-            window.cancelAnimationFrame(frame);
-            frame = 0;
-            toggle.textContent = playing ? 'Pause background' : 'Animate background';
-            toggle.setAttribute('aria-pressed', String(playing));
-            if (playing && !document.hidden) frame = window.requestAnimationFrame(animate);
-        }
-
-        toggle.hidden = false;
-        toggle.addEventListener('click', () => { playing = !playing; update(); });
-        motion.addEventListener('change', () => { playing = !motion.matches; update(); });
-        document.addEventListener('visibilitychange', update);
-        let resizeFrame = 0;
-        window.addEventListener('resize', () => {
-            window.cancelAnimationFrame(resizeFrame);
-            resizeFrame = window.requestAnimationFrame(resize);
-        });
-        resize();
-        update();
-    })();
-    </script>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JanekTech | Useful apps. A connected Cloud.</title><meta name="description" content="Explore JanekTech apps, Cloud services, and PrinterUltimate for Windows. Build, share, and print from a clearer workspace."><meta name="theme-color" content="#07834a">
+<link rel="canonical" href="https://janektech.pl/"><link rel="icon" href="favicon.ico">
+<meta property="og:type" content="website"><meta property="og:site_name" content="JanekTech"><meta property="og:title" content="JanekTech | Useful apps. A connected Cloud.">
+<meta property="og:description" content="Explore JanekTech apps, Cloud services, and PrinterUltimate for Windows. Build, share, and print from a clearer workspace."><meta property="og:image" content="https://janektech.pl/images/og-image.png">
+<link rel="stylesheet" href="site-refresh.css"><link rel="stylesheet" href="home.css"><script src="site.js" defer></script></head>
+<body class="jt-site jt-home"><a class="skip-link" href="#main">Skip to content</a>
+<header class="jt-header"><div class="jt-container jt-header-wrap">
+<a class="jt-brand" href="index.html"><img src="images/logo.png" width="32" height="32" alt=""><span>JanekTech</span></a>
+<nav class="jt-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Overview</a><a href="apps/appmenu.html">Apps</a><a href="https://cloud.janektech.pl/">Cloud</a><a href="docs/docs.html">Docs</a><a href="http://janektechphp.playit.plus/janektech/community.php">Community</a></nav>
+<a class="jt-login" href="https://cloud.janektech.pl/files/?page=login">Sign in</a></div></header><main class="jt-container" id="main">
+<section class="home-hero" aria-labelledby="hero-title"><div>
+<a class="announcement" href="apps/printerultimate/app.html"><span>New</span> Meet PrinterUltimate <span aria-hidden="true">→</span></a>
+<h1 id="hero-title">A little less work.<br><em>A lot more possibility.</em></h1>
+<p class="hero-description">Useful Windows apps and a connected cloud workspace. Build something, make it yours, and share it with the world.</p>
+<div class="hero-actions"><a class="primary-btn" href="apps/appmenu.html">Explore the apps <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="secondary-btn" href="https://cloud.janektech.pl/">Open JanekTech Cloud</a></div>
+<p class="hero-note">Made for your everyday projects.<br>Desktop tools. Files. Websites. All in one place.</p></div>
+<div class="workspace-preview" data-tab-group aria-label="JanekTech platform preview">
+<div class="workspace-top"><span class="workspace-mark">JA</span><strong>JanekTech</strong><span class="preview-label">WORKSPACE PREVIEW</span></div>
+<div class="workspace-body"><div class="workspace-sidebar" role="tablist" aria-label="Explore the platform" aria-orientation="vertical"><small>Workspace</small>
+<button id="tab-cloud" role="tab" aria-selected="true" aria-controls="panel-cloud">Cloud</button><button id="tab-apps" role="tab" aria-selected="false" tabindex="-1" aria-controls="panel-apps">Your apps</button><button id="tab-print" role="tab" aria-selected="false" tabindex="-1" aria-controls="panel-print">Printing</button></div>
+<div class="workspace-main" id="panel-cloud" role="tabpanel" aria-labelledby="tab-cloud"><p class="micro">YOUR WORKSPACE / OVERVIEW</p><h2>Welcome to your next idea.</h2><p>Your files, sites, and links. Connected.</p><div class="workspace-tiles">
+<a class="workspace-tile" href="https://cloud.janektech.pl/files/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z M3 9h18"/></svg><strong>Files</strong><small>Store and share</small></a><a class="workspace-tile" href="https://cloud.janektech.pl/sites/?page=dashboard"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><strong>Sites</strong><small>Build and publish</small></a><a class="workspace-tile" href="https://cloud.janektech.pl/links/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-7 6-2 2a4 4 0 0 1-5-6l4-4a4 4 0 0 1 6 0m2 2 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0"/></svg><strong>Links</strong><small>Shorten and connect</small></a></div><div class="mini-banner"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18H6a5 5 0 1 1 1-10 6 6 0 0 1 11-2 6 6 0 1 1 1 12H7Z"/></svg><div><strong>One account. A connected workspace.</strong><p>Pick up your next project in JanekTech Cloud.</p></div></div></div>
+<div class="workspace-main" id="panel-apps" role="tabpanel" aria-labelledby="tab-apps" hidden><p class="micro">YOUR WORKSPACE / APPS</p><h2>Tools that get out of your way.</h2><p>Find the right app for your next project.</p><div class="workspace-tiles"><a class="workspace-tile" href="apps/wb/app.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg><strong>Website Builder</strong><small>Code and preview</small></a><a class="workspace-tile" href="apps/snakeide/app.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg><strong>SnakeIde</strong><small>Write Python</small></a><a class="workspace-tile" href="apps/jome/app.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><strong>Jome</strong><small>Browse the web</small></a></div></div>
+<div class="workspace-main" id="panel-print" role="tabpanel" aria-labelledby="tab-print" hidden><p class="micro">YOUR WORKSPACE / PRINTERULTIMATE</p><h2>Every page, just how you want it.</h2><p>Preview, position, and print from one workspace.</p><div class="mini-banner"><img class="mini-logo" src="images/apps/printerultimate.ico" alt=""><div><strong>PrinterUltimate for Windows</strong><p>Documents, images, and precise page layouts.</p></div></div><p style="margin-top:24px"><a class="inline-link" href="apps/printerultimate/app.html">Meet PrinterUltimate →</a></p></div></div>
+<div class="workspace-bottom"><span><i class="status-dot"></i> Your ideas start here</span><a href="https://cloud.janektech.pl/">Open Cloud ↗</a></div></div></section>
+<div class="service-strip"><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7v7H3zm11-1 7-1v9h-7zM3 14h7v7l-7-1zm11 0h7v9l-7-1z"/></svg><div><strong>Built for your desktop</strong><span>Windows apps for real work</span></div></div><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18H6a5 5 0 1 1 1-10 6 6 0 0 1 11-2 6 6 0 1 1 1 12H7Z"/></svg><div><strong>Connected by Cloud</strong><span>Files, websites, and short links</span></div></div><div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg><div><strong>Room to create</strong><span>From a quick idea to your next project</span></div></div></div>
+<section class="section-block" aria-labelledby="cloud-title"><div class="section-head"><div><p class="code-label">One connected workspace</p><h2 id="cloud-title">Bring your ideas online.</h2></div><a class="inline-link" href="https://cloud.janektech.pl/">Explore JanekTech Cloud →</a></div><div class="platform-grid">
+<article class="platform-card"><div class="icon-box"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z M3 9h18"/></svg></div><h3>A file. A link. Shared.</h3><p>Keep files in your workspace and send a download link to anyone. No account needed to receive a file.</p><a class="inline-link" href="https://cloud.janektech.pl/files/">Explore Files →</a></article>
+<article class="platform-card"><div class="icon-box"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></div><h3>Give your website a home.</h3><p>Publish a static website from a ZIP, or connect Website Builder to your JanekTech Sites workspace.</p><a class="inline-link" href="https://cloud.janektech.pl/sites/?page=dashboard">Explore Sites →</a></article>
+<article class="platform-card"><div class="icon-box"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-7 6-2 2a4 4 0 0 1-5-6l4-4a4 4 0 0 1 6 0m2 2 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0"/></svg></div><h3>Make a shorter connection.</h3><p>Create a short URL, update where it goes, and manage your links from one dashboard.</p><a class="inline-link" href="https://cloud.janektech.pl/links/">Explore Links →</a></article></div></section>
+<section class="featured-product" aria-labelledby="printer-title"><div class="featured-copy"><span class="tag">NEW WINDOWS APP</span><h2 id="printer-title">Meet PrinterUltimate.</h2><p>A clearer way to print. Bring documents and images together, check your layout, and place everything exactly where it belongs.</p><ul><li>Move, scale, rotate, and duplicate pages</li><li>Print images at their real physical size</li><li>Manage queues and understand printer errors</li></ul><div class="hero-actions"><a class="primary-btn" href="apps/printerultimate/app.html">Explore PrinterUltimate <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="inline-link" href="https://download.janektech.pl/download.php?app=printerultimate">Download ↗</a></div></div><div class="featured-visual"><img src="apps/printerultimate/media/preview.png" alt="PrinterUltimate with a simple sidebar and a full page preview" loading="lazy" width="1500" height="900"></div></section>
+<section class="section-block" aria-labelledby="apps-title"><div class="section-head"><div><p class="code-label">The desktop collection</p><h2 id="apps-title">Made for the way you create.</h2></div><a class="inline-link" href="apps/appmenu.html">Browse all apps →</a></div><div class="app-overview-grid">
+<article class="app-overview"><img src="apps/jome/media/jome.png" alt="" width="45" height="45" loading="lazy"><h3>Jome <span class="tag muted">3.2</span></h3><p>A focused Windows browser with privacy settings, tabs, bookmarks, and Tor windows.</p><a class="inline-link" href="apps/jome/app.html">Explore Jome →</a></article>
+<article class="app-overview"><img src="images/apps/snakeide.png" alt="" width="45" height="45" loading="lazy"><h3>SnakeIde <span class="tag muted">1.0</span></h3><p>Write, run, and debug Python. Manage your project interpreter and build Windows executables.</p><a class="inline-link" href="apps/snakeide/app.html">Explore SnakeIde →</a></article>
+<article class="app-overview"><img src="apps/wb/media/wb6-icon.png" alt="" width="45" height="45" loading="lazy"><h3>Website Builder <span class="tag muted">6</span></h3><p>Code, preview, and test your website locally. Publish it with the JanekTech Sites add-on.</p><a class="inline-link" href="apps/wb/app.html">Explore Website Builder →</a></article></div></section>
+<section class="section-block" style="padding-top:0" aria-labelledby="resources-title"><div class="section-head"><div><p class="code-label">A little help along the way</p><h2 id="resources-title">Keep your project moving.</h2></div></div><div class="resource-row"><a class="resource-link" href="docs/docs.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5C8 2 5 3 2 4v15c4-2 7-1 10 1 3-2 6-3 10-1V4c-4-1-7-2-10 1zm0 0v15"/></svg><div><strong>Documentation</strong><span>Guides, setup, and useful details.</span></div></a><a class="resource-link" href="http://janektechphp.playit.plus/janektech/community.php"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-3-5"/></svg><div><strong>Community</strong><span>Find add-ons and share your work.</span></div></a><a class="resource-link" href="https://cloud.janektech.pl/files/?page=register"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18H6a5 5 0 1 1 1-10 6 6 0 0 1 11-2 6 6 0 1 1 1 12H7Z"/></svg><div><strong>Your Cloud account</strong><span>Get started with a connected workspace.</span></div></a></div></section>
+<section class="network-section" id="janeknetwork"><div><p class="code-label">Minecraft Java Edition</p><h2>There's room to play, too.</h2><p>Join JanekNetwork or host your own server with MCC.</p><p style="margin-top:10px"><a class="inline-link" href="apps/mcc/app.html">Explore server tools →</a></p></div><div><div class="network-address"><code id="jn-server-address">janeknetwork.janektech.pl</code><button class="secondary-btn" id="jn-copy-address" type="button"><span id="jn-copy-label">Copy IP</span></button></div><p class="copy-status" id="jn-copy-status" role="status">Minecraft → Multiplayer → Add Server.</p></div></section>
+<section class="bottom-cta"><h2>Your next idea starts here.</h2><p>Find your next desktop tool or open a connected Cloud workspace.</p><a class="primary-btn" href="apps/appmenu.html">Find your next app <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></section></main><footer class="jt-footer"><a href="index.html">JanekTech <span>© 2026</span></a>
+<nav aria-label="Footer navigation"><a href="apps/appmenu.html">All apps</a><a href="docs/docs.html">Documentation</a><a href="terms.html">Terms</a><a href="https://cloud.janektech.pl/">JanekTech Cloud</a></nav></footer><script src="network.js" defer></script></body></html>
