@@ -1,852 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <meta
-        name="description"
-        content="JanekLauncher 2 for Windows: custom Minecraft versions, Modrinth downloads, mod management, saved servers and a dedicated game console."
-    >
-
-    <title>JanekLauncher 2 | JanekTech</title>
-
-    <link
-        rel="stylesheet"
-        href="app.css"
-    >
-    <meta name="theme-color" content="#07834a">
-    <link rel="stylesheet" href="../../site-theme.css">
-    <link rel="icon" href="../../favicon.ico">
-<link rel="stylesheet" href="../../site-refresh.css">
-<script src="../../site.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JanekLauncher — Minecraft profiles, mods &amp; sharing | JanekTech</title>
+  <meta name="description" content="Create Minecraft profiles, manage mods, and share modpacks with saved codes. JanekLauncher for Windows includes Modrinth downloads, organized settings, and random panorama backgrounds.">
+  <meta name="theme-color" content="#07834a">
+  <link rel="canonical" href="https://janektech.pl/apps/janeklauncher/app.html">
+  <link rel="icon" href="../../favicon.ico">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JanekTech">
+  <meta property="og:title" content="JanekLauncher | Your Minecraft, all in one place">
+  <meta property="og:description" content="Named profiles. A clearer mod library. Modpacks shared by code. Meet the updated JanekLauncher for Windows.">
+  <meta property="og:image" content="https://janektech.pl/apps/janeklauncher/media/mods.webp">
+  <link rel="stylesheet" href="../../site-refresh.css">
+  <link rel="stylesheet" href="app.css">
+  <script src="../../site.js" defer></script>
 </head>
+<body class="jt-site jl-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="jt-header">
+    <div class="jt-container jt-header-wrap">
+      <a class="jt-brand" href="../../index.html"><img src="../../images/logo.png" width="32" height="32" alt=""><span>JanekTech</span></a>
+      <nav class="jt-nav" aria-label="Main navigation">
+        <a href="../../index.html">Overview</a><a href="../appmenu.html" aria-current="page">Apps</a><a href="https://cloud.janektech.pl/">Cloud</a><a href="../../docs/docs.html">Docs</a><a href="http://janektechphp.playit.plus/janektech/community.php">Community</a>
+      </nav>
+      <a class="jt-login" href="https://cloud.janektech.pl/files/?page=login">Sign in</a>
+    </div>
+  </header>
 
+  <main class="jt-container" id="main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span aria-hidden="true">/</span><a href="../appmenu.html">Apps</a><span aria-hidden="true">/</span><span aria-current="page">JanekLauncher</span></nav>
 
-<body class="jt-site ">
+    <section class="jl-hero" aria-labelledby="launcher-title">
+      <div class="jl-hero-copy">
+        <div class="jl-product"><img src="../../images/apps/icon-9.png" alt="" width="54" height="54"><span>Minecraft launcher for Windows</span></div>
+        <h1 id="launcher-title">JanekLauncher</h1>
+        <p class="jl-tagline">Your Minecraft.<br><span>All in one place.</span></p>
+        <p class="jl-lead">Create a profile, find your mods, and share a modpack with a code. A familiar blocky launcher, with a much clearer workspace.</p>
+        <div class="jl-actions"><a class="primary-btn" href="#download">Download for Windows <span aria-hidden="true">↓</span></a><a class="secondary-btn" href="#screenshots">Take a look <span aria-hidden="true">↗</span></a></div>
+        <p class="jl-platform">Free · Windows 10 / 11 · 64-bit</p>
+      </div>
+      <figure class="jl-hero-preview">
+        <div class="jl-preview-bar"><span class="jl-window-mark" aria-hidden="true"></span><span>Inside JanekLauncher</span><span class="jl-preview-badge">MODS &amp; SHARING</span></div>
+        <a href="#screenshots" aria-label="Explore JanekLauncher screenshots"><img src="media/mods.webp" width="1280" height="800" fetchpriority="high" alt="JanekLauncher's blocky mod library, searchable mod list, and sharing-code sidebar"></a>
+        <figcaption><span class="jl-live-dot" aria-hidden="true"></span> The updated launcher, with an example profile and code.</figcaption>
+      </figure>
+    </section>
 
-    <!-- =====================================================
-         BACKGROUND
-         ===================================================== -->
+    <nav class="jl-section-nav" aria-label="On this page"><a href="#whats-new">What’s new</a><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#getting-started">Get started</a><a href="#download">Download</a></nav>
 
-    <div
-        class="background-layer"
-        aria-hidden="true"
-    ></div>
+    <section class="jl-update" id="whats-new" aria-labelledby="update-title">
+      <div><p class="code-label">The latest launcher update</p><h2 id="update-title">More organized. Still blocky.</h2><p>The classic square buttons and Minecraft scenery stay. Your mod tools, sharing codes, and settings now have a place of their own.</p></div>
+      <ul><li>Saved modpack codes with one-click copying</li><li>A sliding sidebar with expandable mod tools</li><li>Settings grouped into clear categories</li><li>Faster, random panorama backgrounds</li></ul>
+    </section>
 
-    <div
-        class="background-overlay"
-        aria-hidden="true"
-    ></div>
+    <section class="jl-section" id="features" aria-labelledby="features-title">
+      <div class="jl-section-heading"><div><p class="code-label">Built around your next session</p><h2 id="features-title">Less setup. More Minecraft.</h2></div><p>Keep each profile’s files together and the tools you need close by.</p></div>
+      <div class="jl-features">
+        <article class="jl-feature"><span class="jl-feature-number">01 / PROFILES</span><h3>A home for every modpack</h3><p>Create named profiles with their own game folders. Choose a Minecraft version and use Forge, NeoForge, Fabric, Quilt, or vanilla.</p></article>
+        <article class="jl-feature"><span class="jl-feature-number">02 / MOD LIBRARY</span><h3>Find it. Enable it. Play.</h3><p>Search installed mods, filter enabled or disabled files, and open the tools sidebar to add, remove, or toggle a selected mod.</p></article>
+        <article class="jl-feature"><span class="jl-feature-number">03 / SHARING</span><h3>A modpack, shared by code</h3><p>Upload a modpack or import one with a 16-character code. Uploaded and imported codes stay saved with the profile, ready to copy next time.</p></article>
+        <article class="jl-feature"><span class="jl-feature-number">04 / MODRINTH</span><h3>Find compatible mods</h3><p>Browse Modrinth inside the launcher, choose files for your Minecraft version and loader, and include required dependencies when downloading.</p></article>
+        <article class="jl-feature"><span class="jl-feature-number">05 / SETTINGS</span><h3>Everything in its place</h3><p>Move between General, Profiles, Sharing, Java, and Backgrounds. Solid panels and compact controls keep each setting readable.</p></article>
+        <article class="jl-feature"><span class="jl-feature-number">06 / BACKGROUNDS</span><h3>A different view each time</h3><p>Random panoramas from four photo folders. An eight-second hold and a two-second fade keep the scenery moving without repeating a folder straight away.</p></article>
+      </div>
+      <div class="jl-also"><span>Also inside</span><ul><li>Microsoft sign-in &amp; offline profiles</li><li>Saved servers</li><li>Live game console</li><li>ZIP import &amp; export</li><li>Java selection</li><li>Crash-report shortcut</li></ul></div>
+    </section>
 
-
-
-    <!-- =====================================================
-         NAVBAR
-         ===================================================== -->
-
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="jt-header jt-header-collapsible">
-        <div class="jt-container jt-header-wrap">
-            <a class="jt-brand" href="../../index.html"><img src="../../images/logo.png" alt="" width="31" height="31"><span>JanekTech</span></a>
-            <button class="jt-menu" id="mobile-menu-button" type="button" aria-label="Open navigation" aria-controls="nav-links" aria-expanded="false">☰</button>
-            <nav class="jt-nav" id="nav-links" aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../apps/appmenu.html" aria-current="page">Apps</a><a href="../../docs/docs.html">Docs</a><a href="http://janektechphp.playit.plus/janektech/community.php">Community</a></nav>
-            <a class="jt-login" href="http://janektechphp.playit.plus/janektech/login.html">Log in <span aria-hidden="true">↗</span></a>
+    <section class="jl-section" id="screenshots" aria-labelledby="screenshots-title">
+      <div class="jl-section-heading"><div><p class="code-label">A closer look</p><h2 id="screenshots-title">Your launcher, clearly laid out.</h2></div><p>Real launcher previews with example profile data.</p></div>
+      <div class="jl-gallery" data-tab-group>
+        <div class="jl-gallery-tabs" role="tablist" aria-label="Launcher screenshots">
+          <button type="button" id="tab-mods" role="tab" aria-selected="true" aria-controls="panel-mods">Mods &amp; sharing</button>
+          <button type="button" id="tab-settings" role="tab" aria-selected="false" aria-controls="panel-settings" tabindex="-1">Settings</button>
+          <button type="button" id="tab-backgrounds" role="tab" aria-selected="false" aria-controls="panel-backgrounds" tabindex="-1">Backgrounds</button>
         </div>
-    </header>
-
-
-
-    <!-- =====================================================
-         PAGE
-         ===================================================== -->
-
-    <main class="page-shell" id="main">
-
-
-        <!-- =================================================
-             BREADCRUMBS
-             ================================================= -->
-
-        <nav
-            class="breadcrumbs"
-            aria-label="Breadcrumb"
-        >
-
-            <a href="../../index.html">
-                Home
-            </a>
-
-            <span>
-                ›
-            </span>
-
-            <a href="../appmenu.html">
-                Apps
-            </a>
-
-            <span>
-                ›
-            </span>
-
-            <strong>
-                JanekLauncher 2
-            </strong>
-
-        </nav>
-
-
-
-        <!-- =================================================
-             HERO
-             ================================================= -->
-
-        <section class="app-hero glass-card">
-
-
-            <!-- LOGO -->
-
-            <div class="app-logo-panel">
-
-                <img
-                    src="../../images/apps/icon-9.png"
-                    alt="JanekLauncher 2"
-                >
-
-            </div>
-
-
-
-            <!-- MAIN INFO -->
-
-            <div class="app-heading">
-
-
-                <span class="eyebrow">
-                    MINECRAFT LAUNCHER
-                </span>
-
-
-                <h1>
-                    JanekLauncher 2
-                </h1>
-
-
-                <p class="app-summary">
-                    Launch Minecraft with Microsoft login or an offline profile. Create custom versions, download compatible mods from Modrinth, and manage your mods, servers and game console in one launcher.
-                </p>
-
-
-
-                <div class="app-tags">
-
-                    <span>
-                        Windows
-                    </span>
-
-                    <span>
-                        Minecraft
-                    </span>
-
-                    <span>
-                        Modpacks
-                    </span>
-
-                    <span>
-                        Free
-                    </span>
-
-                    <span class="status-tag">
-                        Current release
-                    </span>
-
-                </div>
-
-
-
-                <div class="hero-actions">
-
-
-                    <a
-                        class="primary-button"
-                        href="#download"
-                    >
-                        Download launcher
-                    </a>
-
-
-                    <a
-                        class="secondary-button"
-                        href="#screenshots"
-                    >
-                        View screenshots
-                    </a>
-
-
-                </div>
-
-
-            </div>
-
-
-
-            <!-- QUICK INFO -->
-
-            <aside class="quick-info">
-
-
-                <div>
-
-                    <span>
-                        Launcher
-                    </span>
-
-                    <strong>
-                        JanekLauncher 2
-                    </strong>
-
-                </div>
-
-
-                <div>
-
-                    <span>
-                        Platform
-                    </span>
-
-                    <strong>
-                        Windows 10 / 11
-                    </strong>
-
-                </div>
-
-
-                <div>
-
-                    <span>
-                        Modpacks
-                    </span>
-
-                    <strong>
-                        Supported
-                    </strong>
-
-                </div>
-
-
-                <div>
-
-                    <span>
-                        Login
-                    </span>
-
-                    <strong>
-                        Microsoft / Offline
-                    </strong>
-
-                </div>
-
-
-            </aside>
-
-
-        </section>
-
-
-
-        <!-- =================================================
-             CONTENT
-             ================================================= -->
-
-        <div class="content-layout">
-
-
-            <!-- =============================================
-                 MAIN COLUMN
-                 ============================================= -->
-
-            <div class="main-column">
-
-
-
-                <!-- =========================================
-                     ABOUT
-                     ========================================= -->
-
-                <section class="section-card glass-card">
-
-
-                    <div class="section-heading">
-
-
-                        <span class="section-number">
-                            01
-                        </span>
-
-
-                        <div>
-
-                            <p class="eyebrow">
-                                ABOUT
-                            </p>
-
-                            <h2>
-                                Your Minecraft versions, mods and servers
-                            </h2>
-
-                        </div>
-
-
-                    </div>
-
-
-
-                    <p>
-
-                        JanekLauncher 2 is a custom Minecraft launcher
-                        designed to make switching between Minecraft
-                        versions, modpacks and accounts simple.
-
-                    </p>
-
-
-                    <p>
-
-                        Choose a Minecraft version, select your account
-                        and press PLAY. If Minecraft is not installed,
-                        JanekLauncher 2 can download the required files
-                        automatically.
-
-                    </p>
-
-
-                    <p>
-
-                        Create a custom version with a name, Minecraft version and mod loader. Then add local mods or download them from Modrinth in the Mods tab. Each custom version keeps its own game folder.
-
-                    </p>
-
-
-                </section>
-
-
-
-                <!-- =========================================
-                     SCREENSHOTS
-                     ========================================= -->
-
-                <section
-                    class="section-card glass-card"
-                    id="screenshots"
-                >
-
-
-                    <div class="section-heading">
-
-
-                        <span class="section-number">
-                            02
-                        </span>
-
-
-                        <div>
-
-                            <p class="eyebrow">
-                                GALLERY
-                            </p>
-
-                            <h2>
-                                Screenshots
-                            </h2>
-
-                        </div>
-
-
-                    </div>
-
-
-
-                    <div class="screenshot-grid">
-
-
-                        <!-- LOGIN SCREEN -->
-
-                        <a
-                            class="screenshot-item"
-                            href="1.png"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-
-                            <img
-                                src="1.png"
-                                alt="JanekLauncher 2 login screen"
-                            >
-
-                            <span>
-                                Login page
-                            </span>
-
-                        </a>
-
-
-
-                        <!-- MAIN MENU -->
-
-                        <a
-                            class="screenshot-item"
-                            href="2.png"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-
-                            <img
-                                src="2.png"
-                                alt="JanekLauncher 2 main menu"
-                            >
-
-                            <span>
-                                Main launcher menu
-                            </span>
-
-                        </a>
-
-
-                    </div>
-
-
-                </section>
-
-
-
-                <!-- =========================================
-                     FEATURES
-                     ========================================= -->
-
-                <section class="section-card glass-card">
-
-
-                    <div class="section-heading">
-
-
-                        <span class="section-number">
-                            03
-                        </span>
-
-
-                        <div>
-
-                            <p class="eyebrow">
-                                FEATURES
-                            </p>
-
-                            <h2>
-                                What it can do
-                            </h2>
-
-                        </div>
-
-
-                    </div>
-
-
-
-<div class="timeline">
-<article><span class="timeline-dot"></span><div><div class="timeline-title"><h3>Minecraft versions</h3></div><ul><li>Launch releases, old beta versions and old alpha versions</li><li>Automatic Minecraft installation</li><li>Create named custom versions with separate game folders</li></ul></div></article>
-<article><span class="timeline-dot"></span><div><div class="timeline-title"><h3>Mods and Modrinth</h3></div><ul><li>Search and download mods directly without an API key</li><li>Filter files by Minecraft version and mod loader</li><li>Choose a release and include required dependencies</li><li>Download progress and checksum verification</li><li>Add local JARs, enable or disable mods, remove mods and open the mod folder</li></ul></div></article>
-<article><span class="timeline-dot"></span><div><div class="timeline-title"><h3>Custom versions and modpacks</h3></div><ul><li>Forge, NeoForge, Fabric and Quilt support</li><li>Custom replacement client JAR support</li><li>Import JanekLauncher modpack ZIP files</li><li>Export a custom version and its mods as a modpack</li></ul></div></article>
-<article><span class="timeline-dot"></span><div><div class="timeline-title"><h3>Accounts and Java</h3></div><ul><li>Microsoft sign-in and saved login</li><li>Offline profiles with custom token and UUID controls</li><li>Offline token and UUID generators</li><li>Select your own Java installation</li><li>Clear cache and forget the saved Microsoft login</li></ul></div></article>
-<article><span class="timeline-dot"></span><div><div class="timeline-title"><h3>Tabs and game tools</h3></div><ul><li>Dedicated Main, Mods, Servers, News, Game Console and Settings tabs</li><li>Saved servers and quick launch into a selected server</li><li>Minecraft news tab</li><li>Live Minecraft output in the Game Console</li><li>Optionally switch to the console when Minecraft starts</li><li>Image background from icons/back.png</li></ul></div></article>
-</div>
-                </section>
-
-
-
-
-                <!-- =========================================
-                     RELEASE
-                     ========================================= -->
-
-                <section class="section-card glass-card">
-
-
-                    <div class="section-heading">
-
-
-                        <span class="section-number">
-                            04
-                        </span>
-
-
-                        <div>
-
-                            <p class="eyebrow">
-                                RELEASE NOTES
-                            </p>
-
-                            <h2>
-                                What’s new in version 2
-                            </h2>
-
-                        </div>
-
-
-                    </div>
-
-
-
-<div class="timeline"><article><span class="timeline-dot"></span><div><div class="timeline-title"><h3>JanekLauncher 2</h3></div><ul><li>Tabbed interface with separate console and settings</li><li>Built-in Modrinth search and verified downloads</li><li>Create custom versions directly, then add mods from the Mods tab</li><li>Built-in mod manager and modpack export</li><li>Saved servers, Minecraft news and cache cleanup</li><li>Custom image background using icons/back.png</li></ul></div></article></div>
-                </section>
-
-
-            </div>
-
-
-
-            <!-- =============================================
-                 RIGHT COLUMN
-                 ============================================= -->
-
-            <aside class="side-column">
-
-
-
-                <!-- Upload JanekLauncher2_Setup.exe beside this page or replace its href with your hosted installer URL. -->
-                <!-- =========================================
-                     DOWNLOAD
-                     ========================================= -->
-
-                <section
-                    class="download-card glass-card"
-                    id="download"
-                >
-
-
-                    <span class="download-icon">
-                        ↓
-                    </span>
-
-
-                    <p class="eyebrow">
-                        LATEST RELEASE
-                    </p>
-
-
-                    <h2>
-                        Download JanekLauncher 2
-                    </h2>
-
-
-                    <p>
-
-                        Minecraft launcher for 64-bit Windows.
-
-                    </p>
-
-
-
-                    <a
-                        class="download-button"
-                        href="https://download.janektech.pl/download.php?app=janeklauncher"
-                    >
-
-                        <span>
-
-                            <small>
-                                Download
-                            </small>
-
-                            <strong>
-                                JanekLauncher 2
-                            </strong>
-
-                        </span>
-
-
-                        <b>
-                            ↓
-                        </b>
-
-                    </a>
-					
-					
-
-
-                    <div class="download-details">
-
-
-                        <div>
-
-                            <span>
-                                File
-                            </span>
-
-                            <strong>
-                                JanekLauncher2_Setup.exe
-                            </strong>
-
-                        </div>
-
-
-
-                        <div>
-
-                            <span>
-                                Type
-                            </span>
-
-                            <strong>
-                                Windows application
-                            </strong>
-
-                        </div>
-
-
-
-                        <div>
-
-                            <span>
-                                Price
-                            </span>
-
-                            <strong>
-                                Free
-                            </strong>
-
-                        </div>
-
-
-                    </div>
-
-
-                </section>
-
-
-
-                <!-- =========================================
-                     REQUIREMENTS
-                     ========================================= -->
-
-                <section class="side-card glass-card">
-
-
-                    <h2>
-                        System requirements
-                    </h2>
-
-
-
-                    <ul class="requirements">
-
-
-                        <li>
-
-                            <span>
-                                OS
-                            </span>
-
-                            <strong>
-                                Windows 10 or 11
-                            </strong>
-
-                        </li>
-
-
-
-                        <li>
-
-                            <span>
-                                Architecture
-                            </span>
-
-                            <strong>
-                                64-bit
-                            </strong>
-
-                        </li>
-
-
-
-                        <li>
-
-                            <span>
-                                RAM
-                            </span>
-
-                            <strong>
-                                4 GB minimum
-                            </strong>
-
-                        </li>
-
-
-
-                        <li>
-
-                            <span>
-                                Internet
-                            </span>
-
-                            <strong>
-                                Required for downloads
-                            </strong>
-
-                        </li>
-
-
-
-                        <li>
-
-                            <span>
-                                Java
-                            </span>
-
-                            <strong>
-                                Version depends on Minecraft
-                            </strong>
-
-                        </li>
-
-
-                    </ul>
-
-
-                </section>
-
-
-
-                <!-- =========================================
-                     LOADERS
-                     ========================================= -->
-
-                <section class="side-card glass-card">
-
-
-                    <h2>
-                        Supported loaders
-                    </h2>
-
-
-                    <div class="loader-list">
-
-                        <span>
-                            Forge
-                        </span>
-
-                        <span>
-                            NeoForge
-                        </span>
-
-                        <span>
-                            Fabric
-                        </span>
-
-                        <span>
-                            Quilt
-                        </span>
-
-                    </div>
-
-
-                </section>
-
-
-
-                <!-- =========================================
-                     IMPORTANT
-                     ========================================= -->
-
-                <section class="side-card glass-card">
-
-
-                    <h2>
-                        Minecraft account
-                    </h2>
-
-
-                    <p class="side-text">
-
-                        JanekLauncher 2 supports Microsoft account
-                        sign-in.
-
-                    </p>
-
-
-                    <p class="side-text">
-
-                        Minecraft itself is not included with the
-                        launcher.
-
-                    </p>
-
-
-                </section>
-
-
-            </aside>
-
-
-        </div>
-
-
-    </main>
-
-
-
-    <!-- =====================================================
-         FOOTER
-         ===================================================== -->
-
-    <footer class="jt-footer">
-        <a href="../../index.html">JanekTech <span>© 2026</span></a>
-        <nav aria-label="Footer links">
-            <a href="../../docs/docs.html">Documentation</a>
-            <a href="../../apps/ver/index.html">Version archive</a>
-            <a href="../../terms.html">Terms</a>
-        </nav>
-    </footer>
-
-
-
-    <!-- =====================================================
-         MOBILE MENU
-         ===================================================== -->
-
-    <script>
-
-
-        const menuButton =
-            document.getElementById(
-                "mobile-menu-button"
-            );
-
-
-        const navLinks =
-            document.getElementById(
-                "nav-links"
-            );
-
-
-        menuButton.addEventListener(
-            "click",
-            () => {
-
-                const expanded = navLinks.classList.toggle("show");
-                menuButton.setAttribute("aria-expanded", String(expanded));
-                menuButton.setAttribute("aria-label", expanded ? "Close navigation" : "Open navigation");
-
-            }
-        );
-
-
-    </script>
-
-
+        <figure id="panel-mods" role="tabpanel" aria-labelledby="tab-mods" tabindex="0"><a href="media/mods.webp" target="_blank" rel="noopener"><img src="media/mods.webp" width="1280" height="800" loading="lazy" alt="Searchable mod library with enabled and disabled filters, a saved example code, and expandable mod actions"></a><figcaption><strong>Mods &amp; sharing</strong><span>Search your library, copy a saved code, and slide out the tools you need. Example code shown.</span><a href="media/mods.webp" target="_blank" rel="noopener">Full size ↗</a></figcaption></figure>
+        <figure id="panel-settings" role="tabpanel" aria-labelledby="tab-settings" tabindex="0" hidden><a href="media/settings.webp" target="_blank" rel="noopener"><img src="media/settings.webp" width="1280" height="800" loading="lazy" alt="Settings category sidebar and a solid Profiles panel with compact blocky buttons"></a><figcaption><strong>Organized settings</strong><span>Five categories, readable panels, and straightforward controls.</span><a href="media/settings.webp" target="_blank" rel="noopener">Full size ↗</a></figcaption></figure>
+        <figure id="panel-backgrounds" role="tabpanel" aria-labelledby="tab-backgrounds" tabindex="0" hidden><a href="media/backgrounds.webp" target="_blank" rel="noopener"><img src="media/backgrounds.webp" width="1280" height="800" loading="lazy" alt="Background settings explaining random photo folders and the faster eight-second hold with two-second fades"></a><figcaption><strong>Your own scenery</strong><span>Four panorama sets, random choices, and smooth fades. Reload photos without restarting.</span><a href="media/backgrounds.webp" target="_blank" rel="noopener">Full size ↗</a></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="jl-section jl-start" id="getting-started" aria-labelledby="start-title">
+      <div class="jl-section-heading"><div><p class="code-label">From download to your first session</p><h2 id="start-title">Pick a profile. Make it yours.</h2></div></div>
+      <ol class="jl-steps"><li><span>1</span><div><h3>Create your profile</h3><p>Sign in with Microsoft or choose an offline profile. Use <strong>+ Profile</strong> to select Minecraft and a mod loader.</p></div></li><li><span>2</span><div><h3>Add your mods</h3><p>Open <strong>Mods</strong> to add local JARs or browse Modrinth. Search and filter the library to keep track of what is enabled.</p></div></li><li><span>3</span><div><h3>Play, or share a code</h3><p>Press <strong>PLAY</strong> to install and launch. To share the pack, upload it from the sidebar and copy its saved code.</p></div></li></ol>
+      <details class="jl-photo-help"><summary>How do I add my own panorama backgrounds?</summary><div><p>Inside the launcher’s <code>icons/backrounds</code> folder, use four subfolders named <code>one</code>, <code>second</code>, <code>third</code>, and <code>fourth</code>. Each set uses <code>panorama_0.png</code> through <code>panorama_3.png</code>.</p><p>Open <strong>Settings → Backgrounds → Reload photos</strong>. The launcher chooses a random photo from another available folder after each eight-second hold, then fades for two seconds.</p></div></details>
+    </section>
+
+    <section class="jl-download" id="download" aria-labelledby="download-title">
+      <div><p class="code-label">Ready for your next world?</p><h2 id="download-title">Get JanekLauncher for Windows.</h2><p>Your profiles, mods, servers, and sharing codes in one familiar launcher.</p><a class="primary-btn" href="https://download.janektech.pl/download.php?app=janeklauncher">Open Windows download <span aria-hidden="true">↗</span></a><p class="jl-download-note">Free · 64-bit Windows 10 / 11</p></div>
+      <div class="jl-requirements"><h3>Before you play</h3><dl><div><dt>Java</dt><dd>Use a Java version suitable for the Minecraft version you choose.</dd></div><div><dt>Internet</dt><dd>Needed for sign-in, downloads, and modpack sharing.</dd></div><div><dt>Game files</dt><dd>Minecraft and mods are downloaded or added separately. Memory needs depend on your version and modpack.</dd></div></dl></div>
+    </section>
+  </main>
+  <footer class="jt-footer"><a href="../../index.html">JanekTech <span>© 2026</span></a><nav aria-label="Footer navigation"><a href="../appmenu.html">All apps</a><a href="../../docs/docs.html">Documentation</a><a href="../../terms.html">Terms</a><a href="https://cloud.janektech.pl/">JanekTech Cloud</a></nav></footer>
 </body>
-
 </html>
